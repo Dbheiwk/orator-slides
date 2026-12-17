@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TikTok login code</title>
+<body style="font:18px -apple-system,sans-serif;padding:24px">
+<h2>Copy this code back to Claude</h2>
+<p id="c" style="word-break:break-all;background:#f2f0fa;padding:16px;border-radius:12px"></p>
+<script>
+const p=new URLSearchParams(location.search);
+document.getElementById('c').textContent=p.get('code')||('No code. '+(p.get('error_description')||p.get('error')||''));
+</script>
